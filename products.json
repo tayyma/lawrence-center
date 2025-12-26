@@ -1,0 +1,149 @@
+[
+  {
+    "id": 1,
+    "name": "ستاندات خشب ",
+    "price": 35,
+    "images": ["https://i.ibb.co/nNf5FpKV/Screenshot-2025-08-28-191551.png"],
+    "category": "منزلي",
+    "description": "ستاندات خشبية أنيقة للمجات والقطع الخشبية، تضيف لمسة دافئة لديكور منزلك."
+  },
+  {
+    "id": 2,
+    "name": "مطرة ستيتش",
+    "price": 25,
+    "images": ["https://i.ibb.co/xSXP34CB/Screenshot-2025-08-29-185746.png"],
+    "category": "حافظات ومطرات",
+    "description": "مطرة ماء بتصميم شخصية ستيتش المحبوبة، مثالية للاستخدام اليومي."
+  },
+  {
+    "id": 3,
+    "name": "مج هاند ميد",
+    "price": 15,
+    "images": ["https://i.ibb.co/Gv3xv0j0/Screenshot-2025-08-29-190044.png"],
+    "category": "منزلي",
+    "description": "مج مصنوع يدويًا بحب، مثالي لقهوة الصباح أو كهدية مميزة."
+  },
+  {
+    "id": 4,
+    "name": "ساعة يد أنيقة",
+    "price": 15,
+    "images": ["https://i.ibb.co/DDVY9wK8/Screenshot-2025-08-29-190354.png"],
+    "category": "اكسسوارات",
+    "description": "ساعة يد بتصميم عصري وأنيق تناسب جميع الإطلالات."
+  },
+  {
+    "id": 5,
+    "name": "دفتر هارد كفر",
+    "price": 15,
+    "images": ["https://i.ibb.co/hJ9w04vd/Screenshot-2025-08-29-190634.png"],
+    "category": "مكتب",
+    "description": "دفتر بغلاف مقوى عالي الجودة لتدوين ملاحظاتك وأفكارك."
+  },
+  {
+    "id": 6,
+    "name": "حقيبة مكياج",
+    "price": 20,
+    "images": [
+      "https://i.ibb.co/rGsNhbCQ/Screenshot-2025-08-29-191000.png",
+      "https://i.ibb.co/0jPkVWH0/Screenshot-2025-09-22-105531.png"
+    ],
+    "category": "لها",
+    "description": "حقيبة مكياج عملية وأنيقة لتنظيم جميع مستحضرات التجميل الخاصة بك."
+  },
+  {
+    "id": 7,
+    "name": "حافظات حرارة للبارد والسخن",
+    "price": 15,
+    "images": ["https://i.ibb.co/QFRTgDHZ/Screenshot-2025-08-27-172205.png"],
+    "category": "حافظات ومطرات",
+    "description": "حافظات حرارة للحفاظ على مشروباتك باردة أو ساخنة لفترات طويلة."
+  },
+  {
+    "id": 8,
+    "name": "كماشات للشعر",
+    "price": 10,
+    "images": ["https://i.ibb.co/ZpW5p42Y/Screenshot-2025-08-27-171843.png"],
+    "category": "لها",
+    "description": "كماشات شعر بتصميم عملي وأنيق لتثبيت تسريحاتك بكل سهولة."
+  },
+  {
+    "id": 9,
+    "name": "مج هاند ميد",
+    "price": 20,
+    "images": ["https://i.ibb.co/PsM4xqjn/Screenshot-2025-08-27-172711.png"],
+    "category": "منزلي",
+    "description": "مج مصنوع يدويًا بحب، مثالي لقهوة الصباح أو كهدية مميزة."
+  },
+  {
+    "id": 10,
+    "name": "ابريق وفنجان ",
+    "price": 30,
+    "images": ["https://i.ibb.co/PzVQtzHn/Screenshot-2025-09-01-113750.png"],
+    "category": "منزلي",
+    "description": "ابريق وفنجان بتصميم أنيق، مثالي لتقديم القهوة أو الشاي."
+  },
+  {
+    "id": 11,
+    "name": "ساعات عشكل كرومي",
+    "price": 25,
+    "images": ["https://i.ibb.co/4Zt37yS1/Screenshot-2025-09-01-115304.png"],
+    "category": "مكتب",
+    "description": "ساعات عصرية على شكل كرومي، تصميم لافت للنظر يجمع بين المرح والستايل، مناسبة لكل الأعمار ولمحبي التميز."
+  },
+  {
+    "id": 12,
+    "name": "لابوبو ",
+    "price": 25,
+    "images": ["https://i.ibb.co/RpdzGgMQ/Screenshot-2025-09-01-115831.png"],
+    "category": "اكسسوارات",
+    "description": "ميدالية لابوبو ، تصميم كيوت وعصري، تضيف لمسة لطافة لمفاتيحك أو شنطتك."
+  },
+  {
+    "id": 13,
+    "name": "حافظة حرارة ",
+    "price": 20,
+    "images": ["https://i.ibb.co/RGsG7tKS/Screenshot-2025-09-01-120528.png"],
+    "category": "حافظات ومطرات",
+    "description": "حافظة حرارة بتصميم عملي وأنيق، تحافظ على درجة حرارة مشروباتك لفترة طويلة."
+  },
+  {
+    "id": 14,
+    "name": "مطرات بتصميمات مختلفة",
+    "price": 15,
+    "images": ["https://i.ibb.co/Kc5PKxkY/Screenshot-2025-09-01-120822.png"],
+    "category": "حافظات ومطرات",
+    "description": "مطرات ماء بتصميمات متنوعة تناسب جميع الأذواق، مثالية للاستخدام اليومي."
+  },
+  {
+    "id": 15,
+    "name": "ميداليات بتصميمات مختلفة",
+    "price": 10,
+    "images": ["https://i.ibb.co/9KX0RsC/Screenshot-2025-09-01-121420.png"],
+    "category": "اكسسوارات",
+    "description": "ميداليات بتصميمات متنوعة تناسب جميع الأذواق، تضيف لمسة شخصية لمفاتيحك أو شنطتك."
+  },
+  {
+    "id": 16,
+    "name": "بونيه دانتيل",
+    "price": 15,
+    "images": ["https://i.ibb.co/6JX7YcRG/Screenshot-2025-09-01-120947.png"],
+    "category": "اكسسوارات",
+    "description": "بونيه دانتيل أنيق وعصري، مثالي لتثبيت الشعر وإضافة لمسة جمالية لإطلالتك."
+  },
+  {
+    "id": 17,
+    "name": "سناسيل ستانلس ستيل ",
+    "price": 20,
+    "images": ["https://i.ibb.co/mVNXqkZ7/Screenshot-2025-09-01-121839.png"],
+    "category": "لها",
+    "description": "سناسيل ستانلس ستيل بتصميم أنيق وعصري، يضيف لمسة جمالية لإطلالتك اليومية."
+  },
+  {
+    "id": 18,
+    "name": "تقويم مكتبي",
+    "price": 15,
+    "images": ["https://i.ibb.co/sd5mmR6M/Screenshot-2025-09-01-122645.png"],
+    "category": "مكتب",
+    "description": "تقويم مكتبي بتصميم عملي وأنيق، يساعدك على تنظيم مواعيدك وأعمالك اليومية."
+  }
+]
